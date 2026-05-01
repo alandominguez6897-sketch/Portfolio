@@ -1,0 +1,103 @@
+<br/><br/>
+<h1>PROJETS PERSONNELS</h1>
+<br/>
+@for (project of projectList; track project) {
+    <section class="baseSection">
+        <h2 class="centerElement">{{project[0]}}</h2>
+        <br/>
+        <p class="centerElement sideMargin"><strong>Description :</strong> {{project[1]}}</p>
+        <br/>
+        <section class="baseSection secondarySection">
+            <h3 class="centerElement">Images :</h3>
+            <br/>
+            @for (image of project[2]; track image) {
+                <img class="projetImage" src={{image}} alt="Image du projet"/>
+                <br/>
+            }
+        </section>
+        <br/>
+        <div class="projectMeta">
+            <p class="dateLabel sideMargin"><strong>Date :</strong> {{project[3]}}</p>
+            <p class="toolsLabel sideMargin"><strong>Outils et langages utilisés :</strong> {{project[4]}}</p>
+            <p class="stateLabel sideMargin"><strong>État :</strong> {{project[5]}}</p>
+        </div>
+        <br/>
+        <p class="centerElement"><strong>Contributeurs :</strong> {{project[6]}}</p>
+        <br/><br/>
+        <div class="centerElement">
+            <a class="projetImage" href={{project[7]}}>
+                <button>VOIR LE PROJET</button>
+            </a>
+        </div>
+    </section>
+    <br/>
+}
+<br/><br/>
+<h1 class="centerElement">REQUÊTES</h1>
+<br/>
+@for (request of requetesList; track request) {
+    <section class="baseSection">
+        <h2 class="centerElement">{{request[0]}}</h2>
+        <br/>
+        <p class="centerElement sideMargin"><strong>Requête :</strong> {{request[1]}}</p>
+        <br/>
+        <p class="centerElement sideMargin"><strong>Description :</strong> {{request[2]}}</p>
+        <br/>
+        <section class="baseSection secondarySection">
+            <h3 class="centerElement">Images :</h3>
+            <br/>
+            @for (image of request[3]; track image) {
+                <img class="projetImage" src={{image}} alt="Image du projet"/>
+                <br/>
+            }
+        </section>
+        <br/>
+        <div class="projectMeta">
+            <p class="dateLabel sideMargin"><strong>Date :</strong> {{request[4]}}</p>
+            <p class="toolsLabel sideMargin"><strong>Outils et langages utilisés :</strong> {{request[5]}}</p>
+            <p class="stateLabel sideMargin"><strong>État :</strong> {{request[6]}}</p>
+        </div>
+        <br/>
+        <p class="centerElement"><strong>Contributeurs :</strong> {{request[7]}}</p>
+        <br/><br/>
+        <div class="centerElement">
+            <a class="projetImage" href={{request[8]}}>
+                <button>VOIR LE PROJET</button>
+            </a>
+        </div>
+    </section>
+}
+<br/><br/>
+<h1 class="centerElement">CONTRIBUTIONS</h1>
+<br/>
+@for (contribution of contributionsList; track contribution) {
+    <section class="baseSection">
+        <h2 class="centerElement">{{contribution[0]}}</h2>
+        <p class="centerElement"><strong>Créé par :</strong> {{contribution[1]}}</p>
+        <br/>
+        <p class="centerElement sideMargin"><strong>Contributions :</strong> {{contribution[2]}}</p>
+        <br/>
+        <p class="centerElement sideMargin"><strong>Description :</strong> {{contribution[3]}}</p>
+        <br/>
+        <section class="baseSection secondarySection">
+            <h3 class="centerElement">Images :</h3>
+            <br/>
+            @for (image of contribution[4]; track image) {
+                <img class="projetImage" src={{image}} alt="Image du projet"/>
+                <br/>
+            }
+        </section>
+        <br/>
+        <div class="projectMeta">
+            <p class="dateLabel sideMargin"><strong>Date :</strong> {{contribution[5]}}</p>
+            <p class="toolsLabel sideMargin"><strong>Outils et langages utilisés :</strong> {{contribution[6]}}</p>
+        </div>
+        <br/>
+        <div class="centerElement">
+            <a class="projetImage" href={{contribution[7]}}>
+                <button>VOIR LE PROJET</button>
+            </a>
+        </div>
+    </section>
+    <br/>
+}

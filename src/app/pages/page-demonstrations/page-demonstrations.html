@@ -1,0 +1,71 @@
+<br/><br/>
+<h1 class="centerElement">DÉMONSTRATIONS</h1>
+<br/>
+<section class="baseSection">
+    <p><u>Version 1.0</u></p>
+    <h1><span style="color:blue">C</span><span style="color:red">o</span><span style="color:yellow">l</span><span style="color:limegreen">o</span><span style="color:hotpink">r</span><span style="color:black">s</span> RNG</h1>
+    <br/>
+    <p class="centerElement sideMargin">Ici, vous cliquez sur <strong>"click me"</strong> pour faire <strong>apparaître un élément aléatoire</strong>.
+        Vous pouvez ensuite <strong>prendre</strong> cet élément, et <strong>le déposer</strong> dans la <strong>dropzone</strong> et <strong>le vendre</strong>.</p>
+    <p class="centerElement sideMargin">Vous pouvez ensuite aller dans le <strong>Magasin (ci-dessous)</strong> afin d'<strong>acheter</strong> de
+        <strong>nouvelles améliorations</strong> ou <strong>couleurs</strong>.</p>
+    <br/>
+
+    <section class="baseSection secondarySection">
+        <br/>
+        <h4 id="CashLabel" class="cashLabel">Argent : 0</h4>
+
+        <section id="DropZone" class="baseSection dropzoneSection">
+            <br/>
+            <h3 class="dropzoneText">DROPZONE</h3>
+        </section>
+
+        <button id="SubmitButton" class="submitButtonPlacement" (click)="OnSellPressed()">VENDRE</button>
+        <h4 id="BlockSpawnedLabel" class="blockSpawnedParagraph">Il n'y a personne.</h4>
+        <section class="baseSection spawnBlockSection">
+            @for (draggable of draggables; track draggable) {
+                <section id={{draggable}} class="movable" (mousedown)="OnDragStart($event)" [class.dragging]="ObjectDragged"></section>
+            }
+        </section>
+        <button id="SpawnButton" class="spawnButtonPlacement" (click)="OnSpawnPressed($event)">CLICK ME</button>
+        <br/>
+        <button id="DeleteAll" class="deleteAllButtonPlacement" (click)="OnDeleteAllPressed($event)">SUPPRIMER TOUT</button>
+        <br/><br/>
+    </section>
+    <br/>
+    <h1>Découvertes</h1>
+    <section class="baseSection secondarySection">
+        <br/>
+        <h4 id="DiscoveredColorLabel" class="centerElement">Couleurs découvertes (0/--)</h4>
+        <br/>
+        <ul id="DiscoveriesList">
+            @for (color of discoveredColors; track color) {
+                <li id="Total{{color}}"></li>
+                <li id="NewListElement"></li>
+            }
+        </ul>
+        <br/>
+    </section>
+    <br/>
+    <h1>Magasin</h1>
+    <section class="baseSection secondarySection">
+        <br/>
+        <h4 class="centerElement">Acheter des améliorations ou de nouvelles couleurs</h4>
+        <br/><br/><br/><br/><br/>
+        <button id="BuyRandomColorButton" class="buyRandomColorButtonPlacement" (click)="OnRandomColorPressed()">ACHETER COULEUR ALÉATOIRE (PRIX : {{PriceForRandomColor}})</button>
+        <br/>
+        <p class="centerElement">Permet d'ajouter une couleur aléatoire à la liste de couleurs trouvables.</p>
+        <br/>
+        <p id="RandomColorParagraph" class="centerElement">Aucune couleur n'a été sortie.</p>
+        <br/>
+        <section class="baseSection thirdSection">
+            <br/>
+            <h4 class="centerElement">Couleurs disponibles :</h4>
+            <br/>
+            <p id="RandomColorsList" class="centerElement sideMargin"></p>
+            <br/>
+        </section>
+        <br/>
+    </section>
+    <br/>
+</section>

@@ -1,0 +1,86 @@
+.movable {
+    width: 20px;
+    height: 20px;
+    background-color: #ffcc00;
+    border-radius: 4px;
+    cursor: grab;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    transition: none;
+}
+
+.dropzoneSection {
+    position: relative;
+    background-color: aliceblue;
+    outline-style: solid;
+    height: 10%;
+    width: 10%;
+    margin-left: 56.5%
+}
+
+.dropzoneText {
+    position: relative;
+    text-align: center;
+}
+
+.submitButtonPlacement {
+    position: relative;
+    width: 12.2%;
+    margin-left: 57.75%;
+}
+
+.cashLabel {
+    position: relative;
+    margin-left: 60%;
+}
+
+.spawnButtonPlacement {
+    position: relative;
+    width: 11.8%;
+    margin-left: 31.5%;
+}
+
+.dropzoneSection {
+  min-height: 140px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius: 10px;
+  border: 1px dashed rgba(255,255,255,0.06);
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.0));
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+.dropzoneSection.highlight {
+  box-shadow: 0 18px 40px rgba(96,165,250,0.12), inset 0 1px 0 rgba(255,255,255,0.02);
+  transform: translateY(-4px);
+}
+
+.spawnBlockSection {
+    position: relative;
+    background-color:rgb(76, 132, 134);
+    height: 100px;
+    width: 10%;
+    margin-left: 30%;
+    margin-top: -25%;
+    margin-bottom: 5%;
+}
+
+.blockSpawnedParagraph {
+    position: relative;
+    margin-left: 1%;
+    margin-top: 0%;
+}
+
+.deleteAllButtonPlacement {
+    position: relative;
+    margin-left: 30.25%;
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+
+.buyRandomColorButtonPlacement {
+    position: relative;
+    margin-left: 35%;
+    margin-bottom: 3%;
+}

@@ -1,0 +1,318 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* thème */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+:root{
+  --bg: #0f1724;
+  --bg-accent: linear-gradient(180deg,#071024 0%, #0f1724 100%);
+  --card: rgba(255,255,255,0.03);
+  --card-2: rgba(255,255,255,0.04);
+  --glass: rgba(255,255,255,0.06);
+  --text: #e6eef8;
+  --muted: #9fb0c8;
+  --accent: #5eead4;
+  --accent-2: #60a5fa;
+  --radius: 12px;
+  --shadow-lg: 0 10px 30px rgba(2,6,23,0.6);
+  --transition: 200ms cubic-bezier(0.2,0.9,0.2,1);
+}
+
+
+:host, body, html {
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg-accent);
+  color: var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+.baseSection {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: var(--radius);
+  padding: 24px;
+  margin: 18px auto;
+  max-width: 1100px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* nested sections */
+.secondarySection, .thirdSection {
+  background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+  padding: 20px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+/* layout helpers */
+.centerElement { text-align:center; }
+.rightElement { text-align: right; }
+.sideMargin { padding: 0 18px; }
+
+/* headings */
+h1 { font-weight:800; letter-spacing: -0.6px; color: var(--text); margin:8px 0 16px; text-align: center; }
+h3.dropzoneText { letter-spacing:2px; color:var(--muted); }
+
+/* movable items */
+.movable {
+  width:46px;
+  height:46px;
+  border-radius:10px;
+  display:inline-block;
+  margin:8px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.5);
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: grab;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.projetImage {
+  height: 50%;
+  width: 50%;
+  margin: auto;
+  display: block;
+}
+
+.spawnBlockSection {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+
+/* buttons */
+button {
+  background: linear-gradient(180deg, var(--accent-2), #2563eb);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight:600;
+  box-shadow: 0 8px 24px rgba(37,99,235,0.18);
+  transition: transform var(--transition), box-shadow var(--transition), opacity var(--transition);
+}
+button:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(37,99,235,0.12); }
+button:active { transform: translateY(-1px) scale(.995); }
+
+/* subtle text markers */
+.blockSpawnedParagraph { color:var(--muted); font-weight:500; }
+
+/* list styling */
+#RandomColorsList span { display:inline-block; margin-right:8px; padding:4px 8px; border-radius:8px; background:rgba(255,255,255,0.02); color:var(--text); }
+
+/* discovered list */
+#DiscoveriesList { display:flex; gap:12px; flex-wrap:wrap; list-style:none; padding:0; margin:0; }
+
+.app-root,
+:root > body > .wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.mainFooter {
+    position: relative;
+  width: 100%;
+  background: linear-gradient(180deg,#0b1220 0%, #0f1724 100%);
+  box-shadow: 0 6px 18px rgba(2,6,23,0.4);
+  z-index: 1000;
+  color: #fff;
+  padding: 14px 0; /* vertical padding, horizontal padding on inner section */
+  box-sizing: border-box;
+  align-items: center;
+  display: block;
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.mainHeader {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg,#0b1220 0%, #0f1724 100%);
+  box-shadow: 0 6px 18px rgba(2,6,23,0.4);
+  z-index: 1000;
+  color: #fff;
+  padding: 14px 0; /* vertical padding, horizontal padding on inner section */
+  box-sizing: border-box;
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 10px;
+}
+
+/* inner wrapper: center content and use flex layout so h4 and nav align */
+.mainHeader > section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;       /* vertical alignment between h4 and nav */
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.mainHeader h4,
+.mainHeader .mainNavigation {
+  margin: 0;
+}
+
+/* navigation container: buttons in one row */
+.mainNavigation {
+  display: flex;
+  gap: 8px;
+  align-items: center; /* center vertically with the h4 */
+}
+
+.hamburgerButton {
+  display: none;
+  width: 44px;
+  height: 40px;
+  padding: 0;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+/* header buttons: same height and centered content */
+.mainNavigation button {
+  height: 40px;
+  width: 100px;
+  padding: 6px 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0; /* reset any previous margins */
+  border-radius: 8px;
+  color: inherit;
+  border: none;
+}
+
+/* Neutralize legacy placement classes that used large manual margins */
+.accueilButtonPlacementHeader,
+.projetsButtonPlacementHeader,
+.contactButtonPlacementHeader,
+.demoButtonPlacementHeader {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.demoButtonPlacementHeader {
+  width: 40% !important;
+}
+
+.cvButton {
+  display: block;
+  margin: 0 auto;
+}
+
+.cvImage {
+  width: 100%;
+  height: 1000px;
+}
+
+.linkedInImage, .gitHubImage{
+  height: 50px;
+  width: 50px;
+  background-color: blue;
+}
+
+.linkedInImage {
+  margin-top: 0%;
+}
+.gitHubImage {
+  margin-left: 5%;
+  margin-bottom: 0%;
+}
+
+
+/* responsive tweaks */
+@media (max-width:720px){
+  .baseSection { padding:16px; margin:12px; }
+  .movable { width:40px; height:40px; }
+  button { padding:10px 12px; }
+}
+
+/* Projects page: align date and tools on a single row */
+.projectMeta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin:8px 0 12px 0;
+}
+.projectMeta .dateLabel,
+.projectMeta .toolsLabel, .projectMeta .stateLabel{
+  margin:0;
+  font-size:0.95rem;
+  color:var(--muted, #9fb0c8);
+}
+.projectMeta .toolsLabel{
+  text-align:right;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  max-width:65%;
+}
+
+@media (max-width: 900px) {
+  .mainHeader > section {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .hamburgerButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+  }
+
+  .mainNavigation {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding-top: 6px;
+  }
+
+  .mainNavigation.mobileOpen {
+    display: flex;
+  }
+
+  .mainNavigation button,
+  .demoButtonPlacementHeader {
+    width: 100% !important;
+    height: 44px;
+  }
+
+  .projectMeta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .projectMeta .toolsLabel {
+    max-width: 100%;
+    text-align: left;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  .projetImage {
+    width: 100%;
+    height: auto;
+    max-width: 480px;
+  }
+}
+
+/* prefers dark/light fallback */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-accent: linear-gradient(180deg,#f8fbff 0%, #eef6ff 100%);
+    --card: rgba(10,20,35,0.03);
+    --text: #0b1220;
+  }
+}
